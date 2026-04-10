@@ -1,21 +1,23 @@
-<!-- Animated Banner -->
+<!-- Premium Banner -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ashish%20Kumar&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20Backend%20Developer&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Ashish%20Kumar&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20MERN%20Developer&descAlignY=60"/>
 </p>
 
-<h3 align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Developer;Building+Real+World+Projects;Always+Learning+New+Things" />
-</h3>
+<!-- Typing Animation -->
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Frontend+Developer+%7C+HTML+%7C+CSS+%7C+JavaScript+%7C+React;Backend+Developer+%7C+NodeJS+%7C+Express;Database+%7C+MongoDB+%7C+MySQL;API+Testing+%7C+Postman+%7C+ThunderClient;Building+Real+World+Projects" />
+</p>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 About Me
 
-- 🔭 Working on Full Stack Projects
-- 🌱 Learning MERN Stack & System Design
-- 💡 Building Scalable Applications
-- 🎯 Goal: Production Ready Developer
-- ⚡ Love Building Real Projects
+- 🔭 Currently building **Real World Projects**
+- 🌱 Learning **System Design & Advanced Backend**
+- 🚀 Building scalable **Full Stack Applications**
+- 💡 Passionate about solving real-world problems
+- 🎯 Goal: **Production Ready Full Stack Developer**
 
 ---
 
@@ -24,7 +26,7 @@
 <p align="center">
 
 <a href="https://github.com/ashishkumar-code">
-<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white&labelColor=000&color=000"/>
+<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/ashish-kumar-fullstack">
@@ -39,53 +41,79 @@
 
 ---
 
-# 💻 Tech Stack
+# 🚀 Tech Stack
 
-### Languages
+## 🎨 Frontend
 
-![JavaScript](https://img.shields.io/badge/javascript-000?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/python-000?style=for-the-badge&logo=python)
-
----
-
-### Backend
-
-![NodeJS](https://img.shields.io/badge/node.js-000?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/express-000?style=for-the-badge&logo=express)
+![HTML](https://img.shields.io/badge/HTML-000?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-000?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react)
 
 ---
 
-### Frontend
+## ⚙️ Backend
 
-![React](https://img.shields.io/badge/react-000?style=for-the-badge&logo=react)
-![HTML](https://img.shields.io/badge/html-000?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/css-000?style=for-the-badge&logo=css3)
-
----
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/mongodb-000?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/mysql-000?style=for-the-badge&logo=mysql)
+![NodeJS](https://img.shields.io/badge/NodeJS-000?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-000?style=for-the-badge&logo=express)
 
 ---
 
-# 🌐 Portfolio
+## 🗄 Database
 
-<p align="center">
-<a href="https://github.com/ashishkumar-code">
-<img src="https://img.shields.io/badge/View%20My%20Portfolio-000?style=for-the-badge&logo=vercel"/>
-</a>
-</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-000?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-000?style=for-the-badge&logo=mysql)
+
+---
+
+## 🔧 API Testing
+
+![Postman](https://img.shields.io/badge/Postman-000?style=for-the-badge&logo=postman)
+![ThunderClient](https://img.shields.io/badge/ThunderClient-000?style=for-the-badge&logo=thunderbird)
 
 ---
 
 # 🚀 Featured Projects
 
-- 🔐 CRM System  
-- 📄 AI Resume Builder  
-- 🏋️ Gym Management System  
-- 🌐 Portfolio Website  
+# 💼 JobAdda
+
+<p align="center">
+
+<a href="https://jobadda.in/">
+<img src="https://img.shields.io/badge/Visit%20Website-000?style=for-the-badge&logo=google-chrome"/>
+</a>
+
+</p>
+
+**JobAdda** is a job portal platform designed to connect job seekers and employers.
+
+### Features
+
+- Job Listing Platform  
+- Employer Dashboard  
+- User Authentication  
+- Job Application System  
+- Responsive UI  
+
+### Tech Stack
+
+- Node.js  
+- Express  
+- MySQL  
+- JavaScript  
+- EJS  
+
+---
+
+# 🧠 Project Cards
+
+<p align="center">
+
+<a href="https://jobadda.in/">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ashishkumar-code&repo=jobadda&theme=tokyonight" />
+</a>
+
+</p>
 
 ---
 
@@ -109,18 +137,18 @@
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ashishkumar-code&theme=tokyonight" />
-</p>
-
----
-
 # 📈 Contribution Graph
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishkumar-code&theme=tokyo-night" />
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=ashishkumar-code&theme=tokyonight" />
 </p>
 
 ---
@@ -137,11 +165,10 @@
 
 ```javascript
 const Ashish = {
-    code: ["JavaScript", "Python"],
-    technologies: {
-        frontend: ["React", "HTML", "CSS"],
-        backend: ["Node", "Express"],
-        database: ["MongoDB", "MySQL"]
-    },
-    currentFocus: "Building Production Level Apps"
+    frontend: ["HTML", "CSS", "JavaScript", "React"],
+    backend: ["NodeJS", "Express"],
+    database: ["MongoDB", "MySQL"],
+    apiTesting: ["Postman", "ThunderClient"],
+    currentFocus: "Building Production Level Applications",
+    funFact: "I build projects that solve real-world problems"
 };
