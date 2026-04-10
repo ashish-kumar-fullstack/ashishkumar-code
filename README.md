@@ -1,37 +1,42 @@
-# Hi, I'm Ashish Kumar 👋
+<h1 align="center">Hi 👋, I'm Ashish Kumar</h1>
 
-### Full Stack Developer | MERN Stack | Backend Developer
-
----
-
-## 🚀 About Me
-
-- 🔭 Currently working on Full Stack Projects
-- 🌱 Learning MERN Stack & System Design
-- 💡 Building scalable backend applications
-- 🎯 Goal: Become Production-Level Full Stack Developer
+<h3 align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Developer;Node.js+Developer;Always+Learning+New+Things&center=true&width=500&height=50">
+</h3>
 
 ---
 
-## 🌐 Socials
+# 🚀 About Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
+- 🔭 Currently working on **Full Stack Projects**
+- 🌱 Learning **MERN Stack & System Design**
+- 💡 Building **Scalable Backend Applications**
+- 🎯 Goal: **Production-Level Full Stack Developer**
+- ⚡ Fun Fact: I love building real-world projects
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
+</p>
 
 ---
 
 # 💻 Tech Stack
 
-## Languages
+## 🚀 Languages
 
 ![JavaScript](https://img.shields.io/badge/javascript-yellow?style=for-the-badge&logo=javascript)
 ![Python](https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python)
 
 ---
 
-## Frameworks
+## ⚙️ Frameworks
 
 ![NodeJS](https://img.shields.io/badge/node.js-green?style=for-the-badge&logo=node.js)
 ![Express](https://img.shields.io/badge/express-black?style=for-the-badge&logo=express)
@@ -39,7 +44,7 @@
 
 ---
 
-## Database
+## 🗄️ Database
 
 ![MongoDB](https://img.shields.io/badge/mongodb-green?style=for-the-badge&logo=mongodb)
 ![MySQL](https://img.shields.io/badge/mysql-blue?style=for-the-badge&logo=mysql)
@@ -57,20 +62,57 @@
 
 # 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
 # 🔥 GitHub Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical)
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical" />
+</p>
 
 ---
 
 # 📈 Contribution Graph
 
-![Ashish's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=react-dark)
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
+</p>
 
 ---
+
+# 👀 Profile Views
+
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+# ⚡ Fun Section
+
+```javascript
+const Ashish = {
+    code: ["JavaScript", "Python"],
+    askMeAbout: ["Web Dev", "Backend", "MERN"],
+    technologies: {
+        backEnd: ["Node", "Express"],
+        database: ["MongoDB", "MySQL"],
+    },
+    currentFocus: "Building Production Level Applications"
+};
