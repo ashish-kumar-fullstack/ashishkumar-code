@@ -22,6 +22,7 @@
 - 💡 Interested in solving practical business problems through technology
 - 🎯 Goal: Become a **Production-Ready Full Stack Developer**
 - 🤖 Exploring **AI-powered applications, automation, and intelligent business systems**
+- ✍️ Sharing development knowledge and experiences on **DEV Community**
 
 ---
 
@@ -29,12 +30,16 @@
 
 <p align="center">
 
-  <a href="https://github.com/ashishkumar-code">
+  <a href="https://github.com/ashish-kumar-fullstack">
     <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="https://www.linkedin.com/in/ashish-kumar-fullstack">
     <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://dev.to/ashish-kumar-fullstack">
+    <img src="https://img.shields.io/badge/DEV.to-000?style=for-the-badge&logo=devdotto&logoColor=white" />
   </a>
 
   <a href="https://ashish-kumar-fullstack.vercel.app/">
@@ -100,7 +105,21 @@
 
 </p>
 
-My portfolio website showcases my technical skills, projects, education, certifications, and professional experience. It is designed with a responsive and clean interface to help recruiters and clients easily review my work.
+My portfolio website showcases my technical skills, projects, education, certifications, and professional experience. It features a responsive and clean interface that allows recruiters and potential clients to review my work easily.
+
+---
+
+# ✍️ Technical Articles
+
+<p align="center">
+
+  <a href="https://dev.to/ashish-kumar-fullstack">
+    <img src="https://img.shields.io/badge/Read%20My%20Articles%20on%20DEV.to-000?style=for-the-badge&logo=devdotto&logoColor=white" />
+  </a>
+
+</p>
+
+I share articles about full stack development, JavaScript, React.js, Node.js, backend development, APIs, databases, AI integration, and lessons learned while building real-world projects.
 
 ---
 
@@ -108,7 +127,7 @@ My portfolio website showcases my technical skills, projects, education, certifi
 
 ## 💼 JobAdda
 
-**JobAdda** is a full stack job portal and AI resume platform designed to connect job seekers with job opportunities and provide resume-building features.
+**JobAdda** is a full stack job portal and AI resume platform designed to connect job seekers with job opportunities and provide professional resume-building features.
 
 ### Key Features
 
@@ -173,7 +192,7 @@ My portfolio website showcases my technical skills, projects, education, certifi
 
 ## 📄 AI Resume Builder
 
-An AI-powered resume-building application that allows users to enter their details, choose a resume template, improve content using AI, preview the resume, make payment, and download a professional PDF.
+An AI-powered resume-building application that allows users to enter their details, choose a resume template, enhance content using AI, preview the resume, complete payment, and download a professional PDF.
 
 ### Key Features
 
@@ -200,7 +219,7 @@ An AI-powered resume-building application that allows users to enter their detai
 
 ## 🌐 Personal Portfolio Website
 
-A responsive personal portfolio website created to showcase my skills, projects, education, certifications, and professional journey.
+A responsive personal portfolio website developed to showcase my skills, projects, education, certifications, and professional journey.
 
 ### Key Features
 
@@ -209,7 +228,7 @@ A responsive personal portfolio website created to showcase my skills, projects,
 - Skills section
 - Education and certification details
 - Contact information
-- LinkedIn and GitHub integration
+- LinkedIn, GitHub, and DEV.to integration
 - Resume download option
 - Clean and recruiter-friendly user interface
 
@@ -227,14 +246,14 @@ A responsive personal portfolio website created to showcase my skills, projects,
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ashishkumar-code&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=ashish-kumar-fullstack&show_icons=true&theme=tokyonight&hide_border=true"
     height="165"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashishkumar-code&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kumar-fullstack&layout=compact&theme=tokyonight&hide_border=true"
     height="165"
   />
 </p>
@@ -245,7 +264,7 @@ A responsive personal portfolio website created to showcase my skills, projects,
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=ashishkumar-code&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=ashish-kumar-fullstack&theme=tokyonight&hide_border=true"
   />
 </p>
 
@@ -255,7 +274,7 @@ A responsive personal portfolio website created to showcase my skills, projects,
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ashishkumar-code&theme=tokyo-night&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ashish-kumar-fullstack&theme=tokyo-night&hide_border=true"
   />
 </p>
 
@@ -265,7 +284,7 @@ A responsive personal portfolio website created to showcase my skills, projects,
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=ashishkumar-code&theme=tokyonight&no-frame=true&row=1&column=6"
+    src="https://github-profile-trophy.vercel.app/?username=ashish-kumar-fullstack&theme=tokyonight&no-frame=true&row=1&column=6"
   />
 </p>
 
@@ -278,6 +297,7 @@ const Ashish = {
   role: "Full Stack Developer",
   education: "Bachelor of Computer Applications",
   code: ["JavaScript"],
+
   frontend: [
     "HTML",
     "CSS",
@@ -285,24 +305,35 @@ const Ashish = {
     "React.js",
     "Tailwind CSS"
   ],
+
   backend: [
     "Node.js",
     "Express.js",
     "REST APIs"
   ],
+
   database: [
     "MongoDB",
     "MySQL"
   ],
+
   authentication: [
     "JWT",
     "Role-Based Access Control"
   ],
+
   apiTesting: [
     "Postman",
     "Thunder Client"
   ],
-  portfolio: "https://ashish-kumar-fullstack.vercel.app/",
+
+  profiles: {
+    github: "https://github.com/ashish-kumar-fullstack",
+    linkedin: "https://www.linkedin.com/in/ashish-kumar-fullstack",
+    devTo: "https://dev.to/ashish-kumar-fullstack",
+    portfolio: "https://ashish-kumar-fullstack.vercel.app/"
+  },
+
   currentFocus: [
     "Production-Level Applications",
     "System Design",
@@ -310,5 +341,6 @@ const Ashish = {
     "AI Integration",
     "Business Automation"
   ],
+
   funFact: "I build software that solves real-world problems"
 };
